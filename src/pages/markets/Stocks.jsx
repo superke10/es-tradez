@@ -13,8 +13,8 @@ const instruments = [
   { name: "NVIDIA", symbol: "NASDAQ:NVDA", kind: "Stock", exchange: "NASDAQ · Equity" },
   { name: "Tesla", symbol: "NASDAQ:TSLA", kind: "Stock", exchange: "NASDAQ · Equity" },
   { name: "Amazon", symbol: "NASDAQ:AMZN", kind: "Stock", exchange: "NASDAQ · Equity" },
-  { name: "S&P 500", symbol: "SP:SPX", kind: "Index", exchange: "S&P Dow Jones Indices" },
-  { name: "Nasdaq 100", symbol: "NASDAQ:NDX", kind: "Index", exchange: "Nasdaq · Index" },
+  { name: "S&P 500 (CFD)", symbol: "FOREXCOM:SPXUSD", kind: "CFD", exchange: "TradingView CFD · index context" },
+  { name: "Nasdaq 100 (CFD)", symbol: "FOREXCOM:NSXUSD", kind: "CFD", exchange: "TradingView CFD · index context" },
 ];
 
 export default function Stocks() {

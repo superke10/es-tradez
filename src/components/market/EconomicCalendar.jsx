@@ -7,6 +7,8 @@ export default function EconomicCalendar({ height = 500 }) {
         scriptSrc="https://s3.tradingview.com/external-embedding/embed-widget-events.js"
         height={height}
         title="Economic calendar"
+        fallbackHref="https://www.tradingview.com/economic-calendar/"
+        fallbackLabel="Open economic calendar"
         config={{
           colorTheme: "dark",
           isTransparent: true,

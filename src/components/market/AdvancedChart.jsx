@@ -74,7 +74,8 @@ export default function AdvancedChart({
         height={height}
         title="Interactive price chart"
         config={{
-          autosize: true,
+          width: "100%",
+          height,
           symbol,
           interval,
           timezone: "Etc/UTC",
