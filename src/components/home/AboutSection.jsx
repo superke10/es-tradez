@@ -49,7 +49,7 @@ export default function AboutSection() {
             </p>
 
             <div className="flex flex-col gap-3">
-              {["5+ years of verified trading history", "Multi-asset coverage: Forex, Crypto, Stocks, Futures", "Real-time signal delivery via community platform"].map((item) => (
+              {["Research-led, risk-first approach", "Multi-asset coverage: Forex, Crypto, Stocks, Futures", "Signal delivery via our community platform"].map((item) => (
                 <div key={item} className="flex items-center gap-3 text-sm text-muted-foreground">
                   <div className="w-1.5 h-1.5 bg-primary rounded-full flex-shrink-0" />
                   {item}

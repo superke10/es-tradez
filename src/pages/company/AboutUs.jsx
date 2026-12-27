@@ -7,7 +7,7 @@ const values = [
   { icon: Target, title: "Precision", desc: "Every signal is backed by multi-timeframe analysis and strict entry criteria." },
   { icon: ShieldCheck, title: "Risk First", desc: "Capital preservation is our priority. Every trade includes a defined stop-loss." },
   { icon: Users, title: "Community", desc: "We grow together. Transparency and accountability are at the core of what we do." },
-  { icon: Award, title: "Track Record", desc: "Our results are verifiable. No hypothetical trades — only live, logged performance." },
+  { icon: Award, title: "Track Record", desc: "We publish only logged results. No hypothetical trades — only transparent, tracked performance." },
 ];
 
 export default function AboutUs() {

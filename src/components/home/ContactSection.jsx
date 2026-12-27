@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Send, MessageSquare, Mail, Instagram, Twitter } from "lucide-react";
+import { Send } from "lucide-react";
 import { base44 } from "@/api/base44Client";
 
 export default function ContactSection() {
@@ -62,23 +62,10 @@ export default function ContactSection() {
             </div>
 
             <div>
-              <h4 className="text-xs text-muted-foreground uppercase tracking-widest mb-4">Connect</h4>
-              <div className="flex gap-3">
-                {[
-                  { icon: Twitter, label: "Twitter" },
-                  { icon: Instagram, label: "Instagram" },
-                  { icon: MessageSquare, label: "Telegram" },
-                  { icon: Mail, label: "Email" },
-                ].map(({ icon: Icon, label }) => (
-                  <button
-                    key={label}
-                    className="w-9 h-9 border border-border rounded-lg flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary/40 transition-all"
-                    title={label}
-                  >
-                    <Icon className="w-4 h-4" />
-                  </button>
-                ))}
-              </div>
+              <h4 className="text-xs text-muted-foreground uppercase tracking-widest mb-4">Reach Us</h4>
+              <p className="text-sm text-muted-foreground">
+                Send a message and our team will reply directly — no automated bots.
+              </p>
             </div>
           </motion.div>
 

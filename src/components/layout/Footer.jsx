@@ -67,7 +67,13 @@ export default function Footer() {
 
         <div className="mt-10 pt-6 border-t border-border flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-muted-foreground">
           <p>© 2026 es-tradez. All rights reserved.</p>
-          <p className="text-center">Trading involves significant risk. Past performance is not indicative of future results.</p>
+          <p className="text-center">
+            Market data by{" "}
+            <a href="https://www.tradingview.com/" target="_blank" rel="noopener nofollow" className="text-primary hover:underline">
+              TradingView
+            </a>
+            . Trading involves significant risk. Past performance is not indicative of future results.
+          </p>
         </div>
       </div>
     </footer>

@@ -1,26 +1,33 @@
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
-import { Zap, Target, Clock, CheckCircle } from "lucide-react";
+import { Zap, Target, Clock, ShieldCheck, Bell, CheckCircle } from "lucide-react";
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
+import usePageTitle from "@/hooks/usePageTitle";
 
 const features = [
-  { icon: Zap, title: "Real-Time Delivery", desc: "Signals sent instantly via our platform the moment conditions are met." },
+  { icon: Zap, title: "Timely Delivery", desc: "Signals sent as setups develop via our platform." },
   { icon: Target, title: "Precise Entries", desc: "Exact entry price, take profit levels, and stop-loss for every signal." },
   { icon: Clock, title: "All Sessions", desc: "Coverage across Asian, London, and New York trading sessions." },
-  { icon: CheckCircle, title: "Verified Results", desc: "Every closed signal is logged and publicly tracked for full transparency." },
+  { icon: ShieldCheck, title: "Logged & Accountable", desc: "Every published signal is logged so results stay honest." },
 ];
 
 const plans = [
   { name: "Starter", price: "$49", period: "/mo", features: ["Forex Signals", "2 markets", "Daily recap", "Community access"] },
-  { name: "Pro", price: "$99", period: "/mo", features: ["All 4 markets", "Real-time alerts", "Detailed analysis", "Priority support"], highlight: true },
+  { name: "Pro", price: "$99", period: "/mo", features: ["All 4 markets", "Timely alerts", "Detailed analysis", "Priority support"], highlight: true },
   { name: "Elite", price: "$199", period: "/mo", features: ["Everything in Pro", "1-on-1 mentorship", "Portfolio review", "Exclusive webinars"] },
 ];
 
 export default function TradingSignals() {
+  usePageTitle(
+    "Trading Signals — es-tradez",
+    "es-tradez trading signals are calculated setups with defined entries and risk. Published signals appear once verified."
+  );
+
   return (
     <div className="min-h-screen bg-background">
       <Navbar />
-      <div className="pt-32 pb-20 px-6">
+      <div className="pt-14 pb-20 px-6">
         <div className="max-w-5xl mx-auto">
           <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
             <span className="text-xs uppercase tracking-widest text-primary font-semibold mb-3 block">Company</span>
@@ -28,7 +35,8 @@ export default function TradingSignals() {
               Trading <span className="text-primary">Signals</span>
             </h1>
             <p className="text-muted-foreground max-w-2xl mb-12 text-sm leading-relaxed">
-              Our signals are not guesses — they are calculated setups based on technical confluence, market structure, and risk-reward validation. Every single one is logged.
+              Our signals are calculated setups based on technical confluence, market structure, and risk-reward
+              validation — not guesses. Every published signal is logged.
             </p>
           </motion.div>
 
@@ -47,6 +55,23 @@ export default function TradingSignals() {
             ))}
           </div>
 
+          <h2 className="font-grotesk font-bold text-foreground text-xl mb-6 text-center">Published Signals</h2>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.3 }}
+            className="bg-card border border-border rounded-2xl p-10 text-center mb-14"
+          >
+            <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-5">
+              <Bell className="w-6 h-6 text-primary" />
+            </div>
+            <h3 className="font-grotesk text-lg font-bold text-foreground mb-2">No published signals at this time</h3>
+            <p className="text-sm text-muted-foreground max-w-md mx-auto">
+              Verified signals will appear here with full entry, targets, stop-loss and outcome once approved for public
+              sharing.
+            </p>
+          </motion.div>
+
           <h2 className="font-grotesk font-bold text-foreground text-xl mb-6 text-center">Membership Plans</h2>
           <div className="grid md:grid-cols-3 gap-5">
             {plans.map((p, i) => (
@@ -61,12 +86,17 @@ export default function TradingSignals() {
                     </li>
                   ))}
                 </ul>
-                <a href="/#contact" className={`text-center py-2 px-4 rounded text-sm font-semibold transition-all ${p.highlight ? "bg-primary text-primary-foreground hover:bg-primary/90" : "border border-border text-foreground hover:border-primary"}`}>
+                <Link to="/company/contact" className={`text-center py-2 px-4 rounded text-sm font-semibold transition-all ${p.highlight ? "bg-primary text-primary-foreground hover:bg-primary/90" : "border border-border text-foreground hover:border-primary"}`}>
                   Get Access
-                </a>
+                </Link>
               </motion.div>
             ))}
           </div>
+
+          <p className="text-xs text-muted-foreground mt-10 max-w-xl mx-auto text-center">
+            Signals are for educational purposes only and are not financial advice. Trading involves significant risk of
+            loss. We do not execute trades on your behalf.
+          </p>
         </div>
       </div>
       <Footer />
