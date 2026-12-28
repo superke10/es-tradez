@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Menu, X, ChevronDown } from "lucide-react";
+import LogoMark from "@/components/brand/LogoMark";
 
 const marketLinks = [
   { label: "Forex", to: "/markets/forex" },
@@ -19,15 +20,7 @@ const pageLinks = [
 function Logo() {
   return (
     <Link to="/" className="flex items-center gap-2.5 group" aria-label="es-tradez home">
-      <div className="relative w-8 h-8 flex-shrink-0">
-        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-8 h-8">
-          <path d="M22 8 C22 8 26 8 26 13 C26 18 18 18 18 23 C18 28 22 28 22 28" stroke="hsl(152 80% 45%)" strokeWidth="3.5" strokeLinecap="round" fill="none" opacity="0.35" />
-          <path d="M10 8 C10 8 6 8 6 13 C6 18 14 18 14 23 C14 28 10 28 10 28" stroke="hsl(152 80% 45%)" strokeWidth="3.5" strokeLinecap="round" fill="none" opacity="0.35" />
-          <path d="M16 26 L16 10" stroke="hsl(152 80% 45%)" strokeWidth="2.5" strokeLinecap="round" />
-          <path d="M10 16 L16 8 L22 16" stroke="hsl(152 80% 45%)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" fill="none" />
-          <polygon points="16,7 23,17 9,17" fill="hsl(152 80% 45%)" opacity="0.9" />
-        </svg>
-      </div>
+      <LogoMark className="w-8 h-8 flex-shrink-0" />
       <div className="flex flex-col leading-none">
         <span className="font-grotesk font-bold text-base tracking-tight">
           <span className="text-foreground">es-</span><span className="text-primary">tradez</span>
